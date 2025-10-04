@@ -1,0 +1,23 @@
+const disha = 56;
+const salman = 98;
+if(disha > salman){
+    console.log("Disha will get tha strawberry");
+}
+else {
+    console.log("Salman will get the strawberry");
+}
+
+
+// inside a function
+
+function getMax(num1, num2){
+    if(num1 > num2){
+        return num1;
+    } else {
+        return num2;
+    }
+}
+const max1 = getMax(96, 79);
+const max2 = getMax(67, 78);
+const more = getMax(max1, max2);
+console.log("max number is : ",more);

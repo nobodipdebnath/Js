@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add your Comment</title>
+</head>
+<body>
+    
+    <h1>Please add your Comment</h1>
+    <div id="comment-container">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur nemo, ad excepturi libero possimus ullam, temporibus cumque molestias corrupti quae voluptatibus odit aliquid saepe! Incidunt, quidem impedit. Incidunt dolore consequuntur explicabo minima laudantium nobis odio tempore, numquam veniam sit voluptatibus itaque animi fugit pariatur ut commodi omnis aut sed voluptates.</p>
+        <p>Veritatis cumque quo possimus dolorum aut doloribus asperiores eius quia quidem pariatur blanditiis accusantium laudantium ducimus fuga saepe illum, porro aliquam? Totam, doloremque reiciendis ratione quisquam corrupti, aperiam sunt pariatur eligendi natus dicta aliquid sit vel possimus sed molestiae sapiente iure, aliquam sequi quibusdam recusandae voluptate quas quidem temporibus! Fugiat!</p>
+        <p>Possimus voluptatibus sequi omnis minus dolorum ullam, commodi provident ea laborum veniam autem illo laudantium sunt mollitia consequuntur non necessitatibus similique maiores odit eos quaerat vel pariatur recusandae? Ipsam, velit atque ipsum magnam dolores animi officiis? Quasi sequi minus rerum placeat eos quod nulla quaerat. Soluta, quae similique. Vel, repellat.</p>
+    </div>
+    <div>
+        <textarea name="" cols="30" rows="5" id="new-comment"></textarea>
+        <br>
+        <button id="button-post">Post</button>
+    </div>
+    <script>
+
+        //step 01 : add event event listener to the post button
+        document.getElementById('button-post').addEventListener('click', function(){
+            //step 02 : het the comment inside the text area
+            const commentBox = document.getElementById('new-comment');
+            const newComment = commentBox.value;
+            //step 03 : set the comment inside the comment container
+            //1. get the comment container
+            //2. creat a net element(p)
+            //3. set the text of the comment as inner text of the p tag
+            //4. add the p tag using appendChild
+            const commentContainer = document.getElementById('comment-container');
+            const p = document.createElement('p');
+            p.innerText = newComment;
+            commentContainer.appendChild(p);
+
+            //step 04: clear the comment box
+            commentBox.value = '';
+        })
+    </script>
+</body>
+</html>

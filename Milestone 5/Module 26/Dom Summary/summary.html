@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Js dom summary</title>
+</head>
+<body>
+    <h1>Final DOM event handlers</h1>
+    <h3 id="handler-text">Default Text</h3>
+    <p id="input-text-display"> Default Input text</p>
+    <input id="input-field" type="text">
+    <button id="button-update">Update</button>
+    <br>
+    <button onclick="handelOnclick()">Add onclick function</button>
+    <button id="event-listener">Handel event by add event listener</button>
+    <script>
+        function handelOnclick(){
+            const handlerStatus = document.getElementById('handler-text');
+            handlerStatus.innerText = 'Handler by function attached on Onclick attribute'
+        }
+
+        // Option 2
+
+        document.getElementById('event-listener').addEventListener('click', function(){
+            const handlerStatus = document.getElementById('handler-text');
+            handlerStatus.innerText = 'Text update by add event listener button'
+        })
+
+        //option 2 recap
+
+        document.getElementById('button-update').addEventListener('click', function(){
+            const inputField = document.getElementById('input-field');
+            const inputText = inputField.value;
+
+            const updateText = document.getElementById('input-text-display');
+            updateText.innerText = inputText;
+        })
+    </script>
+</body>
+</html>

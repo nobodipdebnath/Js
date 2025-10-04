@@ -1,0 +1,10 @@
+const computer ={
+    brand : 'Hp',
+    price : 71000,
+    processor : 'intel',
+    hdd : '512gb',
+    monitor : 'hp'
+
+}
+ const keys = Object.keys(computer);
+ console.log(keys);

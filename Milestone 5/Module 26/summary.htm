@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>summery Event handler</title>
+</head>
+<body>
+    <h1>Explore DOM Event</h1>
+    <button onclick="makeGreen()">Make Green</button>
+    <button id="make-blue">Make Blue</button>
+    <br>
+    <input id="user-email" type="email">
+    <script>
+        //Option One
+        function makeGreen(){
+            document.body.style.backgroundColor = 'green';
+        }
+        // Option Two
+        document.getElementById('make-blue').addEventListener('click', function(){
+            document.body.style.backgroundColor = 'blue';
+        })
+        document.getElementById('user-email').addEventListener('keyup', function(event){
+            console.log(event.target.value);
+        })
+    </script>
+</body>
+</html>

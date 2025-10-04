@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>more events</title>
+</head>
+<body>
+    <h1>Explore more events</h1>
+    <button class="button-more">Events</button>
+    <input id="text-input" type="text">
+
+    <script>
+        document.getElementById('text-input').addEventListener('focus', function(){
+            console.log('Nobodip')
+        })
+        document.getElementById('text-input').addEventListener('blur', function(){
+            console.log('Debnath')
+        })
+        document.getElementById('text-input').addEventListener('keydown', function(){
+            console.log('Key down compleat')
+        })
+        document.getElementById('text-input').addEventListener('keyup', function(){
+            console.log('key up compleat')
+        })
+        document.getElementById('text-input').addEventListener('keypress', function(){
+            console.log('key press compleat')
+        })
+        document.getElementById('button-more').addEventListener('mouseenter', function(){
+
+        })
+    </script>
+</body>
+</html>
